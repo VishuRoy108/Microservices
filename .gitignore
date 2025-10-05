@@ -1,0 +1,16 @@
+
+.vs/
+*.user
+*.suo
+
+
+bin/
+obj/
+
+
+*.vsidx
+*.log
+*.tmp
+
+
+.idea/
